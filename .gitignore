@@ -1,0 +1,42 @@
+# Data and models (use the download script)
+data/
+models/
+checkpoints/
+*.zip
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+
+# Paper drafts and private notes
+*.tex
+*.pdf
+*.docx
+*.bib
+notes/
+private/
+drafts/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# System
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
